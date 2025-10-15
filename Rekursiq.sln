@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Zadacha1", "Zadacha1\Zadacha1.csproj", "{1314488E-B635-4D4A-A1D7-F2007B44CF54}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Zadacha2", "Zadacha2\Zadacha2.csproj", "{DBE2ED10-402B-4D3D-9016-B5DCA1B7CFFA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1314488E-B635-4D4A-A1D7-F2007B44CF54}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1314488E-B635-4D4A-A1D7-F2007B44CF54}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1314488E-B635-4D4A-A1D7-F2007B44CF54}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1314488E-B635-4D4A-A1D7-F2007B44CF54}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DBE2ED10-402B-4D3D-9016-B5DCA1B7CFFA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DBE2ED10-402B-4D3D-9016-B5DCA1B7CFFA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DBE2ED10-402B-4D3D-9016-B5DCA1B7CFFA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DBE2ED10-402B-4D3D-9016-B5DCA1B7CFFA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EE5491E9-5B51-489E-9406-EDD386237DD6}
+	EndGlobalSection
+EndGlobal
